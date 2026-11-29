@@ -1,0 +1,156 @@
+# OpsPilot rules configuration
+# ---------------------------------------------------------------------------
+# Every regulatory or business value used by the rule engine lives here.
+# Each block carries `source`, `verified_on` and `note`.
+#
+# DEMO VALUES. Verify against current SEBI, exchange and AMC rules before
+# relying on them. `verified_on: unverified` means the value was taken from
+# the project specification and has not been checked against a primary source.
+# ---------------------------------------------------------------------------
+
+app:
+  source: "OpsPilot project settings"
+  verified_on: "n/a (application setting)"
+  note: "Simulated clock and display settings for the offline demo."
+  timezone: "Asia/Kolkata"
+  default_sim_today: "2026-12-07"
+  default_sim_time: "08:00"          # the daily brief is built at 8 am IST
+  demo_broker_name: "Northstar Securities (fictional demo broker)"
+
+market:
+  source: "NSE contract specifications (demo subset)"
+  verified_on: "unverified"
+  note: >-
+    Index future lot size and expiry convention used by the synthetic data.
+    The holiday list is a small demo subset, not the full exchange calendar.
+  nifty_lot_size: 65
+  monthly_expiry_weekday: "tuesday"  # last Tuesday of the month
+  holidays: ["2026-12-25", "2027-01-26"]
+
+sip:
+  source: "Common AMC / NACH practice (varies by AMC)"
+  verified_on: "unverified"
+  note: "Number of consecutive failed SIP debits after which the AMC cancels the SIP."
+  consecutive_failures_to_cancel: 3
+  high_priority_at_consecutive_failures: 2   # "one more failure cancels"
+  ending_soon_days: 30
+  bounce_lookback_days: 7                    # alert on failed debits due in the last 7 days
+
+margin:
+  source: "SEBI peak-margin framework and clearing-corporation penalty structure (demo values)"
+  verified_on: "unverified"
+  note: >-
+    Usable margin = min(cash + collateral after haircut, 2 x cash), i.e. at least
+    50% of the margin must be cash. Penalty slabs, escalation and GST as below.
+  snapshots_per_day: 4
+  cash_component_min_pct: 50
+  penalty:
+    small_shortfall_max_amount: 100000   # below Rs 1 lakh AND
+    small_shortfall_max_pct: 10          # below 10% of required margin
+    small_rate_pct: 0.5
+    large_rate_pct: 1.0
+    escalate_after_consecutive_days: 3   # 5% per day beyond the 3rd consecutive day
+    escalate_after_days_in_month: 5      # 5% per day beyond the 5th day in a month
+    escalated_rate_pct: 5.0
+    gst_pct: 18
+    big_move_index_pct: 3                # if Nifty moved >= 3% close-to-close on T,
+                                         # penalise only if the shortfall continues to T+2
+  urgent_mtm_loss_pct_of_margin: 80
+
+tax:
+  source: "Income-tax Act as amended by Finance Act 2024 (tax year 2026-27, demo values)"
+  verified_on: "unverified"
+  note: "Indicative capital-gains parameters. Not tax advice."
+  equity_long_term_months: 12
+  equity_stcg_rate_pct: 20
+  equity_ltcg_rate_pct: 12.5
+  equity_ltcg_exemption: 125000
+  debt_mf_after_2023_04_01: "slab"
+  cess_pct: 4
+  elss_lock_in_years: 3
+  harvest_note_min_amount: 10000           # internal note only if >= this can be harvested
+
+ipo:
+  source: "SEBI T+3 listing timeline and UPI ASBA process (demo values)"
+  verified_on: "unverified"
+  note: "Offsets are in working days from the issue closing day (T)."
+  upi_mandate_cutoff_time: "17:00"     # on closing day
+  retail_max_application: 200000
+  allotment_offset_days: 1
+  unblock_offset_days: 2
+  listing_offset_days: 3
+  result_message_window_days: 2            # send allotment/rejection messages up to T+1+2
+
+kyc:
+  source: "Income-tax PAN format; exchange UCC and KRA requirements (demo values)"
+  verified_on: "unverified"
+  note: "PAN 4th character P = individual. Inactive-account definition must be verified."
+  pan_regex: "^[A-Z]{5}[0-9]{4}[A-Z]$"
+  name_match_threshold: 85             # rapidfuzz token_sort_ratio
+  required_docs: [pan, address_proof, bank_proof, photo, signature]
+  fno_requires_income_proof: true
+  inactive_after_months: 12
+
+support:
+  source: "Internal service levels (demo); SEBI SCORES timeline"
+  verified_on: "unverified"
+  note: "SLA hours by ticket category; SCORES complaints resolution window in days."
+  sla_hours:
+    payout_status: 24
+    fund_addition: 24
+    contract_note: 24
+    kyc_change: 48
+    charges_query: 48
+    pledge_unpledge: 24
+    ipo_status: 24
+    sip_query: 48
+    technical_login: 8
+    complaint: 72
+    other: 48
+  near_breach_pct_time_left: 20
+  scores_resolution_days: 21
+
+back_office:
+  source: "Exchange contract-note timelines (demo value)"
+  verified_on: "unverified"
+  note: "Maximum hours after the trading day by which a contract note must be sent."
+  contract_note_max_hours: 24
+  payout_delay_working_days: 1
+
+partners:
+  source: "Income-tax TDS on commission (demo value); internal policy"
+  verified_on: "unverified"
+  note: "TDS rate on partner commission must be verified for the current year and section."
+  tds_on_commission_pct: 2                 # verify current rate and section
+  inactive_client_days: 90
+  falling_activity_ratio: 0.6              # last month brokerage < 60% of the prior 3-month average
+  falling_activity_min_avg: 3000           # ignore tiny partners whose month-to-month noise is meaningless
+  onboarding_checklist:
+    franchisee: [agreement, pan, gst_certificate, office_address_proof, exchange_ap_registration, bank_details]
+    remisier: [agreement, pan, nism_certificate, exchange_ap_registration, bank_details]
+    channel: [agreement, pan, gst_certificate, board_resolution, bank_details]
+    digital: [agreement, pan, gst_certificate, api_security_review, bank_details]
+    e2e: [agreement, pan, gst_certificate, nism_certificate, exchange_ap_registration, bank_details]
+
+renewals:
+  source: "Internal policy; PFRDA NPS Tier I minimum contribution (demo value)"
+  verified_on: "unverified"
+  note: "Days before a maturity or renewal date on which reminders are raised."
+  remind_days_before: [30, 7, 1]
+  nps_tier1_min_annual_contribution: 1000
+
+research:
+  source: "SEBI (Research Analysts) Regulations disclosure requirement (demo text)"
+  verified_on: "unverified"
+  note: "Disclaimer appended to every distributed research message."
+  disclaimer: >-
+    Research by a SEBI-registered research analyst (fictional demo). Investments in
+    securities markets are subject to market risks. Read all related documents carefully.
+
+ai:
+  source: "OpsPilot project settings"
+  verified_on: "n/a (application setting)"
+  note: "Limits for optional LLM mode. Template mode needs no API key."
+  max_tokens: 600
+  daily_call_cap: 200
+  effort: "low"          # short factual drafting does not need deep thinking

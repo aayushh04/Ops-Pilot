@@ -1,0 +1,605 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T17:16:03+00:00",
+  "title": "Design System: OpsPilot",
+  "extensions": {
+    "colorMeta": {
+      "action": {
+        "role": "primary",
+        "displayName": "Ink Blue",
+        "canonical": "#1D4E89",
+        "tonalRamp": [
+          "#172536",
+          "#234064",
+          "#2A5B97",
+          "#2D76CF",
+          "#6195D4",
+          "#95B5DB",
+          "#C4D4E6",
+          "#EEF2F6"
+        ]
+      },
+      "action-hover": {
+        "role": "primary",
+        "displayName": "Ink Blue Pressed",
+        "canonical": "#173F70",
+        "tonalRamp": [
+          "#172536",
+          "#224064",
+          "#295B98",
+          "#2B75D0",
+          "#6195D5",
+          "#95B4DB",
+          "#C4D3E7",
+          "#EEF2F6"
+        ]
+      },
+      "navy": {
+        "role": "secondary",
+        "displayName": "Security-Ink Navy",
+        "canonical": "#16325C",
+        "tonalRamp": [
+          "#182335",
+          "#253D62",
+          "#2D5694",
+          "#316ECA",
+          "#6590D1",
+          "#97B1D9",
+          "#C5D2E5",
+          "#EEF1F6"
+        ]
+      },
+      "navy-2": {
+        "role": "secondary",
+        "displayName": "Navy Leaf",
+        "canonical": "#1F3E6C",
+        "tonalRamp": [
+          "#192433",
+          "#283E5F",
+          "#32588F",
+          "#3970C3",
+          "#6A91CC",
+          "#9AB2D6",
+          "#C6D2E4",
+          "#EFF2F6"
+        ]
+      },
+      "critical": {
+        "role": "tertiary",
+        "displayName": "Critical Red",
+        "canonical": "#B42318",
+        "tonalRamp": [
+          "#381714",
+          "#6A231D",
+          "#A02A21",
+          "#DD2C1E",
+          "#DE6157",
+          "#E1958F",
+          "#E9C4C1",
+          "#F7EEED"
+        ]
+      },
+      "high": {
+        "role": "tertiary",
+        "displayName": "High Amber-Brown",
+        "canonical": "#B54708",
+        "tonalRamp": [
+          "#3C2011",
+          "#713716",
+          "#AD4C14",
+          "#F05F0C",
+          "#EC854A",
+          "#E9AB87",
+          "#EDCFBD",
+          "#F8F1EC"
+        ]
+      },
+      "warning": {
+        "role": "tertiary",
+        "displayName": "Warning Ochre",
+        "canonical": "#8A6100",
+        "tonalRamp": [
+          "#3E300F",
+          "#755811",
+          "#B4820D",
+          "#FAB001",
+          "#F3BF42",
+          "#EECE82",
+          "#F0E0BB",
+          "#F9F5EC"
+        ]
+      },
+      "info": {
+        "role": "tertiary",
+        "displayName": "Info Slate",
+        "canonical": "#475467",
+        "tonalRamp": [
+          "#22252B",
+          "#3A424D",
+          "#515E70",
+          "#677995",
+          "#8B98AB",
+          "#AEB6C2",
+          "#D0D4DA",
+          "#F1F2F3"
+        ]
+      },
+      "ok": {
+        "role": "tertiary",
+        "displayName": "Settled Green",
+        "canonical": "#1F6E4A",
+        "tonalRamp": [
+          "#193327",
+          "#275F46",
+          "#328F65",
+          "#38C484",
+          "#69CC9F",
+          "#9AD6BB",
+          "#C6E4D6",
+          "#EFF6F3"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#15191E",
+        "tonalRamp": [
+          "#22262A",
+          "#3B424C",
+          "#525F6F",
+          "#687B94",
+          "#8B99AA",
+          "#AEB7C1",
+          "#D0D5DA",
+          "#F1F2F3"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "canonical": "#5B6670",
+        "tonalRamp": [
+          "#242629",
+          "#3E4449",
+          "#586169",
+          "#717E8B",
+          "#929BA4",
+          "#B2B8BE",
+          "#D2D5D8",
+          "#F2F2F3"
+        ]
+      },
+      "faint": {
+        "role": "neutral",
+        "displayName": "Faint",
+        "canonical": "#7A8590",
+        "tonalRamp": [
+          "#242628",
+          "#3F4348",
+          "#596168",
+          "#727E89",
+          "#939BA3",
+          "#B3B8BD",
+          "#D3D5D7",
+          "#F2F2F3"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Cheque Paper",
+        "canonical": "#F4F7F2",
+        "tonalRamp": [
+          "#252C21",
+          "#414F38",
+          "#5D744D",
+          "#789B60",
+          "#97B086",
+          "#B5C5AB",
+          "#D4DBCF",
+          "#F2F4F1"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#262626",
+          "#434343",
+          "#616161",
+          "#7E7E7E",
+          "#9B9B9B",
+          "#B8B8B8",
+          "#D5D5D5",
+          "#F2F2F2"
+        ]
+      },
+      "panel-2": {
+        "role": "neutral",
+        "displayName": "Panel Tint",
+        "canonical": "#EDF2EC",
+        "tonalRamp": [
+          "#232B22",
+          "#3D4D3A",
+          "#567051",
+          "#6E9566",
+          "#90AB8A",
+          "#B1C2AE",
+          "#D2DAD0",
+          "#F1F3F1"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#D3DCD2",
+        "tonalRamp": [
+          "#242923",
+          "#3E4A3D",
+          "#586B56",
+          "#718D6E",
+          "#92A690",
+          "#B3BFB1",
+          "#D2D8D2",
+          "#F2F3F1"
+        ]
+      },
+      "line-2": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#E4EAE3",
+        "tonalRamp": [
+          "#242A23",
+          "#3E4B3C",
+          "#586C55",
+          "#718F6C",
+          "#92A78E",
+          "#B2C0B0",
+          "#D2D9D1",
+          "#F2F3F1"
+        ]
+      },
+      "guilloche-deep": {
+        "role": "neutral",
+        "displayName": "Guilloche Deep",
+        "canonical": "#9DBBA6",
+        "tonalRamp": [
+          "#222B25",
+          "#3A4C40",
+          "#51705A",
+          "#679475",
+          "#8BAB94",
+          "#AEC2B4",
+          "#D0DAD3",
+          "#F1F3F2"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink"
+      },
+      "zero-figure": {
+        "role": "neutral",
+        "displayName": "Zero Figure"
+      },
+      "paper-secondary": {
+        "role": "neutral",
+        "displayName": "Paper Secondary"
+      },
+      "micr-paper": {
+        "role": "neutral",
+        "displayName": "MICR Paper"
+      },
+      "table-line": {
+        "role": "neutral",
+        "displayName": "Table Line"
+      },
+      "micr-perforation": {
+        "role": "neutral",
+        "displayName": "MICR Perforation"
+      },
+      "micr-divider": {
+        "role": "neutral",
+        "displayName": "MICR Divider"
+      },
+      "micr-ink": {
+        "role": "neutral",
+        "displayName": "MICR Ink"
+      },
+      "guilloche-light": {
+        "role": "neutral",
+        "displayName": "Guilloche Light"
+      },
+      "navy-well": {
+        "role": "secondary",
+        "displayName": "Navy Well"
+      },
+      "navy-rule": {
+        "role": "secondary",
+        "displayName": "Navy Rule"
+      },
+      "rail-text": {
+        "role": "secondary",
+        "displayName": "Rail Text"
+      },
+      "rail-muted": {
+        "role": "secondary",
+        "displayName": "Rail Muted"
+      },
+      "rail-accent": {
+        "role": "secondary",
+        "displayName": "Rail Accent"
+      },
+      "selection": {
+        "role": "neutral",
+        "displayName": "Selection"
+      },
+      "chart-teal": {
+        "role": "tertiary",
+        "displayName": "Chart Teal"
+      },
+      "warn-bg": {
+        "role": "tertiary",
+        "displayName": "Warn Background"
+      },
+      "warn-border": {
+        "role": "tertiary",
+        "displayName": "Warn Border"
+      },
+      "warn-text": {
+        "role": "tertiary",
+        "displayName": "Warn Text"
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page title, one per page."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Desk section, review pane and facts-table headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running UI text; 15px base, tabular numerals globally."
+      },
+      "body-instrument": {
+        "displayName": "Instrument Body",
+        "purpose": "Draft message printed on an instrument, max 70ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase labels on amount boxes, metrics and severity words."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Amount-box values in tabular mono."
+      },
+      "dateline": {
+        "displayName": "Dateline",
+        "purpose": "Uppercase mono simulated-date line under page titles."
+      },
+      "micr": {
+        "displayName": "MICR",
+        "purpose": "Facts band on instruments: IDs and figures."
+      }
+    },
+    "shadows": [
+      {
+        "name": "button-lift",
+        "value": "0 2px 6px rgba(21,25,30,.12)",
+        "purpose": "Only on a hovered, enabled button; removed on press. Surfaces never cast shadows at rest."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "The single easing curve (--ease) for every transition and the crossing stamp."
+      },
+      {
+        "name": "control-transition",
+        "value": "160ms",
+        "purpose": "Button transform, background and shadow; nav-link background."
+      },
+      {
+        "name": "button-hover-step",
+        "value": "translateY(-1px)",
+        "purpose": "Buttons step up on hover (with button-lift shadow)."
+      },
+      {
+        "name": "button-press",
+        "value": "translateY(1px)",
+        "purpose": "Buttons press down on click; shadow removed."
+      },
+      {
+        "name": "crossing-stamp",
+        "value": "200ms; opacity 0 to 1, scale 1.08 to 1 at rotate(-30deg)",
+        "purpose": "A/C PAYEE crossing stamped once on approved drafts; off under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "content-max",
+        "value": "1480px"
+      },
+      {
+        "name": "target-min",
+        "value": "1280px"
+      },
+      {
+        "name": "target-max",
+        "value": "1920px"
+      }
+    ],
+    "guilloche": {
+      "value": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='8' viewBox='0 0 24 8'%3E%3Cpath d='M0 4 Q6 0 12 4 T24 4' fill='none' stroke='%239DBBA6' stroke-width='.9'/%3E%3Cpath d='M0 4 Q6 8 12 4 T24 4' fill='none' stroke='%23B9CFC0' stroke-width='.9'/%3E%3C/svg%3E\")",
+      "height": "8px",
+      "tile": "24x8, two interleaved quadratic sine strokes (#9DBBA6, #B9CFC0), stroke-width .9",
+      "purpose": "Top-edge security rule on amount boxes and instruments only."
+    },
+    "icons": {
+      "system": "Material Symbols via Streamlit :material/<name>: for navigation and buttons; inline SVG only for severity glyphs, the mark and the banner shield. No emoji.",
+      "navigation": {
+        "Daily Ops Brief": "today",
+        "Approval Queue": "fact_check",
+        "Client 360": "person_search",
+        "KYC & Onboarding": "badge",
+        "RMS & Margin": "shield",
+        "MF & SIP Desk": "savings",
+        "IPO & Bonds Desk": "gavel",
+        "Research Distribution": "article",
+        "Support Copilot": "support_agent",
+        "Back Office": "inventory_2",
+        "Partner Desk": "handshake",
+        "Compliance Watch": "policy",
+        "Renewals": "event_repeat",
+        "Audit Log": "history",
+        "Rules & Settings": "tune",
+        "About": "info"
+      }
+    },
+    "fonts": {
+      "Public Sans": "self-hosted app/static/fonts/public-sans-latin(-ext).woff2, variable 100-900",
+      "JetBrains Mono": "self-hosted app/static/fonts/jetbrains-mono-latin(-ext).woff2, variable 100-800"
+    },
+    "chartCategorical": [
+      "#1D4E89",
+      "#1F6E4A",
+      "#B54708",
+      "#8A6100",
+      "#0E7490",
+      "#5B6670"
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one filled action per region, ink blue, verb + object label.",
+      "html": "<button class=\"ds-btn-primary\">Approve and send</button>",
+      "css": ".ds-btn-primary{font-family:\"Public Sans\",system-ui,sans-serif;background:var(--action,#1D4E89);color:#fff;border:1px solid var(--action,#1D4E89);border-radius:3px;padding:.5rem 1rem;font-size:15px;font-weight:600;letter-spacing:.005em;cursor:pointer;transition:transform .16s cubic-bezier(.16,1,.3,1),background-color .16s cubic-bezier(.16,1,.3,1),box-shadow .16s cubic-bezier(.16,1,.3,1);} .ds-btn-primary:hover{background:var(--action-h,#173F70);transform:translateY(-1px);box-shadow:0 2px 6px rgba(21,25,30,.12);} .ds-btn-primary:active{transform:translateY(1px);box-shadow:none;} .ds-btn-primary:focus-visible{outline:2px solid #1D4E89;outline-offset:2px;}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "White outlined companion to the primary; the only other button style.",
+      "html": "<button class=\"ds-btn-secondary\">Save edit</button>",
+      "css": ".ds-btn-secondary{font-family:\"Public Sans\",system-ui,sans-serif;background:#fff;color:var(--ink,#15191E);border:1px solid var(--line,#D3DCD2);border-radius:3px;padding:.5rem 1rem;font-size:15px;font-weight:600;letter-spacing:.005em;cursor:pointer;transition:transform .16s cubic-bezier(.16,1,.3,1),background-color .16s cubic-bezier(.16,1,.3,1),box-shadow .16s cubic-bezier(.16,1,.3,1);} .ds-btn-secondary:hover{transform:translateY(-1px);box-shadow:0 2px 6px rgba(21,25,30,.12);} .ds-btn-secondary:active{transform:translateY(1px);box-shadow:none;} .ds-btn-secondary:focus-visible{outline:2px solid #1D4E89;outline-offset:2px;}"
+    },
+    {
+      "name": "Filter Input",
+      "kind": "input",
+      "description": "Streamlit text input as themed: ruled, sharp, paper-secondary fill, ink-blue focus ring.",
+      "html": "<input class=\"ds-input\" placeholder=\"Filter rows by any value\">",
+      "css": ".ds-input{font-family:\"Public Sans\",system-ui,sans-serif;background:#E9EFE8;color:#15191E;border:1px solid #D3DCD2;border-radius:3px;padding:.5rem .75rem;font-size:15px;width:320px;} .ds-input::placeholder{color:#5B6670;} .ds-input:focus-visible{outline:2px solid #1D4E89;outline-offset:2px;}"
+    },
+    {
+      "name": "Navy Rail Navigation",
+      "kind": "nav",
+      "refersTo": "sidebar-rail",
+      "description": "Security-ink navy rail: uppercase section header, active item on navy leaf, simulated clock in the navy well.",
+      "html": "<nav class=\"ds-rail\"><div class=\"ds-rail-h\">Operations</div><a class=\"ds-rail-a is-active\">Daily Ops Brief</a><a class=\"ds-rail-a\">Approval Queue</a><div class=\"ds-clock\"><span>Simulated date · IST</span><b>MON 07 DEC 2026 · 08:00</b></div></nav>",
+      "css": ".ds-rail{font-family:\"Public Sans\",system-ui,sans-serif;background:#16325C;color:#E6EDF5;padding:1rem;width:240px;} .ds-rail-h{color:#A9BAD0;font-size:.7rem;letter-spacing:.09em;text-transform:uppercase;font-weight:700;margin-bottom:.4rem;} .ds-rail-a{display:block;padding:.35rem .6rem;border-radius:3px;font-size:.92rem;cursor:pointer;transition:background-color .16s cubic-bezier(.16,1,.3,1);} .ds-rail-a:hover{background:#1F3E6C;} .ds-rail-a.is-active{background:#1F3E6C;color:#fff;font-weight:600;} .ds-clock{margin-top:.9rem;padding:.6rem .7rem;border:1px solid #2D4C7A;border-radius:3px;background:#13294C;} .ds-clock span{display:block;font-size:.66rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#A9BAD0;} .ds-clock b{display:block;font-family:\"JetBrains Mono\",ui-monospace,monospace;font-size:.86rem;color:#fff;letter-spacing:.03em;margin-top:.2rem;font-weight:600;}"
+    },
+    {
+      "name": "Severity Mark",
+      "kind": "chip",
+      "description": "Glyph + uppercase word + mono count; never colour alone.",
+      "html": "<span class=\"ds-sev ds-sev--critical\"><svg width=\"11\" height=\"11\" viewBox=\"0 0 12 12\"><path d=\"M6 .8 11.2 6 6 11.2.8 6Z\" fill=\"currentColor\"/></svg>Critical<b>26</b></span> <span class=\"ds-sev ds-sev--high\"><svg width=\"11\" height=\"11\" viewBox=\"0 0 12 12\"><circle cx=\"6\" cy=\"6\" r=\"5\" fill=\"currentColor\"/></svg>High<b>4</b></span> <span class=\"ds-sev ds-sev--warning\"><svg width=\"11\" height=\"11\" viewBox=\"0 0 12 12\"><circle cx=\"6\" cy=\"6\" r=\"4.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M6 1.4a4.6 4.6 0 0 1 0 9.2Z\" fill=\"currentColor\"/></svg>Warning<b>13</b></span> <span class=\"ds-sev ds-sev--info\"><svg width=\"11\" height=\"11\" viewBox=\"0 0 12 12\"><circle cx=\"6\" cy=\"6\" r=\"4.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/></svg>Info<b>12</b></span>",
+      "css": ".ds-sev{font-family:\"Public Sans\",system-ui,sans-serif;display:inline-flex;align-items:center;gap:.32rem;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;margin-right:.85rem;} .ds-sev b{font-family:\"JetBrains Mono\",ui-monospace,monospace;font-weight:600;color:#15191E;margin-left:.15rem;} .ds-sev--critical{color:#B42318;} .ds-sev--high{color:#B54708;} .ds-sev--warning{color:#8A6100;} .ds-sev--info{color:#475467;}"
+    },
+    {
+      "name": "Amount Box",
+      "kind": "card",
+      "refersTo": "amount-box",
+      "description": "KPI leaf: guilloché rule on top, uppercase label, mono figure, muted sub-line.",
+      "html": "<div class=\"ds-amount\"><div class=\"lbl\">Critical or high</div><div class=\"val\">55</div><div class=\"sub\">Review these first</div></div>",
+      "css": ".ds-amount{font-family:\"Public Sans\",system-ui,sans-serif;position:relative;background:#fff;border:1px solid #D3DCD2;border-radius:3px;padding:1.05rem .95rem .8rem;overflow:hidden;width:220px;} .ds-amount::before{content:\"\";position:absolute;left:0;right:0;top:0;height:8px;background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='8' viewBox='0 0 24 8'%3E%3Cpath d='M0 4 Q6 0 12 4 T24 4' fill='none' stroke='%239DBBA6' stroke-width='.9'/%3E%3Cpath d='M0 4 Q6 8 12 4 T24 4' fill='none' stroke='%23B9CFC0' stroke-width='.9'/%3E%3C/svg%3E\");background-repeat:repeat-x;opacity:.95;} .ds-amount .lbl{font-size:.72rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#5B6670;} .ds-amount .val{font-family:\"JetBrains Mono\",ui-monospace,monospace;font-size:1.55rem;font-weight:600;color:#15191E;margin-top:.3rem;line-height:1.1;font-variant-numeric:tabular-nums;} .ds-amount .sub{font-size:.76rem;color:#5B6670;margin-top:.35rem;line-height:1.35;}"
+    },
+    {
+      "name": "Ledger Rows",
+      "kind": "custom",
+      "refersTo": "ledger-row",
+      "description": "Ruled findings: 118 px severity column, then text.",
+      "html": "<div class=\"ds-rows\"><div class=\"ds-row\"><span class=\"ds-sev-h\">High</span><span>2 clients short of margin · ₹27,429.07 · est. penalty ₹297.11 incl. GST</span></div><div class=\"ds-row\"><span class=\"ds-nosev\">Note</span><span>16 stock-future positions expiring this month</span></div></div>",
+      "css": ".ds-rows{font-family:\"Public Sans\",system-ui,sans-serif;border-top:1px solid #E4EAE3;max-width:520px;} .ds-row{display:grid;grid-template-columns:118px 1fr;gap:.9rem;align-items:baseline;padding:.52rem 0;border-bottom:1px solid #E4EAE3;font-size:.92rem;line-height:1.45;color:#15191E;} .ds-row:last-child{border-bottom:0;} .ds-sev-h{color:#B54708;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;} .ds-nosev{color:#7A8590;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700;}"
+    },
+    {
+      "name": "Instrument with MICR Band and A/C Payee Crossing",
+      "kind": "custom",
+      "refersTo": "instrument",
+      "description": "Signature: a draft printed as a cheque leaf (flex column, MICR band pinned to the foot), at most five IDs/figures on the band with line-start separators clipped, crossed A/C PAYEE once a human approves.",
+      "html": "<div class=\"ds-inst is-crossed\"><div class=\"ds-cross\">A/C Payee</div><div class=\"payee\"><span>Pay <b>Rahul Mehta</b></span><span>WhatsApp · draft 36 · approved by Admin Demo</span></div><div class=\"body\">Hi Rahul, your SIP of ₹5,000 couldn't be debited on 5 December because of low balance.</div><div class=\"ds-micr\"><div class=\"clip\"><div class=\"row\"><span><i>client id</i>C00001</span><span><i>sip id</i>SIP00001</span><span><i>amount</i>₹5,000</span><span><i>consecutive failures</i>2</span></div></div></div></div>",
+      "css": ".ds-inst{font-family:\"Public Sans\",system-ui,sans-serif;position:relative;background:#fff;border:1px solid #D3DCD2;border-radius:3px;padding:1.1rem 1.15rem 0;overflow:hidden;max-width:420px;display:flex;flex-direction:column;} .ds-inst .ds-micr{margin-top:auto;} .ds-inst::before{content:\"\";position:absolute;left:0;right:0;top:0;height:8px;background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='8' viewBox='0 0 24 8'%3E%3Cpath d='M0 4 Q6 0 12 4 T24 4' fill='none' stroke='%239DBBA6' stroke-width='.9'/%3E%3Cpath d='M0 4 Q6 8 12 4 T24 4' fill='none' stroke='%23B9CFC0' stroke-width='.9'/%3E%3C/svg%3E\");background-repeat:repeat-x;} .ds-inst .payee{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 1rem;font-size:.78rem;color:#5B6670;letter-spacing:.04em;text-transform:uppercase;font-weight:700;margin-top:.15rem;} .ds-inst .payee b{color:#15191E;letter-spacing:.01em;text-transform:none;font-size:.95rem;} .ds-inst .body{font-size:.98rem;line-height:1.6;color:#15191E;margin:.7rem 0 1rem;max-width:70ch;} .ds-inst.is-crossed .payee{padding-left:6.75rem;} .ds-inst.is-crossed .body{margin-top:1.35rem;color:#3D4852;} .ds-micr{margin:0 -1.15rem;padding:.6rem 1.15rem .65rem;border-top:1px dashed #B9C6B8;background:#FBFCFA;font-family:\"JetBrains Mono\",ui-monospace,monospace;font-size:.74rem;color:#2A3440;letter-spacing:.03em;} .ds-micr .clip{overflow:hidden;} .ds-micr .row{display:flex;flex-wrap:wrap;row-gap:.25rem;margin-left:calc(-.7rem - 1px);} .ds-micr span{padding:0 .7rem;border-left:1px solid #C8D3C7;white-space:nowrap;} .ds-micr i{font-style:normal;color:#7A8590;margin-right:.35rem;text-transform:uppercase;} .ds-cross{position:absolute;top:20px;left:-36px;width:150px;transform:rotate(-30deg);text-align:center;border-top:1.5px solid #16325C;border-bottom:1.5px solid #16325C;padding:.16rem 0;color:#16325C;font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;pointer-events:none;animation:ds-stamp .2s cubic-bezier(.16,1,.3,1) both;} @keyframes ds-stamp{from{opacity:0;transform:rotate(-30deg) scale(1.08);}to{opacity:1;transform:rotate(-30deg) scale(1);}} @media (prefers-reduced-motion:reduce){.ds-cross{animation:none;}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Cheque & Draft Security Print",
+    "overview": "Every finding is a payable instrument. The app borrows the material language of an Indian bank cheque leaf: a security-ink navy rail, a faintly green cheque-paper ground, white leaves laid on it, a fine guilloché rule along the top edge of every box that carries an amount, figures and codes set in tabular monospace like a MICR line, and a crossing stamped across a draft once a human has approved it. The look is flat, ruled and printed, never lit or glossy. It replaces stock Streamlit and refuses both the dark trading-terminal dashboard and the pastel SaaS card grid.\n\nDensity is that of an operations ledger read on a 1280 to 1920 px laptop: ruled rows, small uppercase labels, compact padding, a 1480 px content ceiling. Hierarchy comes from weight, case and the 1.125-ish heading ladder, not from colour. Colour is reserved for two jobs only: the one ink-blue action colour on things you can press, and the four severity hues, which never appear without a glyph and a word.\n\nThe system lives inside Streamlit's theme (`.streamlit/config.toml`) plus one injected stylesheet with custom properties on `:root` (`app/components/ui.py`). Fonts are self-hosted variable files (Public Sans 100-900, JetBrains Mono 100-800) served from `app/static/fonts`. The favicon and sidebar mark are the same device: a navy square with two parallel crossing strokes.",
+    "keyCharacteristics": [
+      "Navy security-ink rail; cheque-paper ground; white leaves with 1 px green-grey rules.",
+      "One action colour (ink blue) on pressable things only.",
+      "Severity is glyph + uppercase word (+ mono count), never colour alone.",
+      "Every figure, date, ID and code in tabular monospace; names and prose in the sans.",
+      "Guilloché appears on amount boxes and instruments only.",
+      "Sharp 3 px corners everywhere; flat colour, no gradients, glass or grain.",
+      "Signature move: the MICR facts band and the A/C PAYEE crossing on approved drafts."
+    ],
+    "rules": [
+      {
+        "name": "The One Ink Rule",
+        "body": "Ink blue marks what can be pressed and nothing else. If an element is not a button, link, active tab or focus ring, it is not blue.",
+        "section": "colors"
+      },
+      {
+        "name": "The Glyph-and-Word Rule",
+        "body": "Severity is always a shape (filled diamond critical, filled circle high, half circle warning, hollow circle info) plus the uppercase word. Colour is the third signal, never the only one.",
+        "section": "colors"
+      },
+      {
+        "name": "The No-Violet Rule",
+        "body": "No violet, purple or indigo anywhere; the blues stay in the navy/ink family.",
+        "section": "colors"
+      },
+      {
+        "name": "The Figures-in-Mono Rule",
+        "body": "Money (Indian grouping, ₹), dates, IDs, counts and codes are mono; names and prose are sans. Decide per value, not per column.",
+        "section": "typography"
+      },
+      {
+        "name": "The Weight-and-Case Rule",
+        "body": "Rank by weight and case, not by colour or size jumps. Headings are tightened (-0.012em); labels are opened up (0.06 to 0.09em) and uppercase.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Leaf Rule",
+        "body": "Surfaces never cast shadows at rest. The only shadow in the system is a button's hover lift.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** read every colour and the radius from the `:root` custom properties in `app/components/ui.py` and the Streamlit theme; add new values there first.",
+      "**Do** keep corners at 3 px on every new surface.",
+      "**Do** put every figure, date, ID and code in JetBrains Mono with tabular numerals, and money in Indian grouping.",
+      "**Do** pair every severity colour with its glyph and uppercase word.",
+      "**Do** keep one button pair: ink-blue primary, white outlined secondary; label buttons verb + object; step 1 px on hover, press 1 px on click, 160 ms `cubic-bezier(.16,1,.3,1)`.",
+      "**Do** use Material Symbols (`:material/...:`) for navigation and button icons, and inline SVG for the severity glyphs, mark and shield.",
+      "**Do** print a client-facing draft as an instrument with a MICR band, and cross it only after a human approves.",
+      "**Do** keep the demo banner on every page."
+    ],
+    "donts": [
+      "**Don't** use ink blue on anything that is not pressable.",
+      "**Don't** use violet, purple or indigo.",
+      "**Don't** add gradients, glassmorphism, grain, glows or resting shadows.",
+      "**Don't** round corners beyond 4 px or make pill buttons.",
+      "**Don't** signal severity with colour alone.",
+      "**Don't** use emoji as icons.",
+      "**Don't** spread the guilloché rule beyond amount boxes and instruments, or the crossing beyond approved drafts.",
+      "**Don't** turn the shell dark; the rail is the only navy surface."
+    ]
+  }
+}

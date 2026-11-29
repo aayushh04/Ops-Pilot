@@ -1,0 +1,33 @@
+name: Daily ops job
+
+# 02:30 UTC = 08:00 IST. Runs only when a hosted database is configured
+# (repository secret DATABASE_URL, e.g. a Supabase Postgres URL). Each run moves the
+# demo's simulated "today" forward one day and runs every module's checks.
+on:
+  schedule:
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+
+jobs:
+  run-daily:
+    runs-on: ubuntu-latest
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      LLM_PROVIDER: none
+    steps:
+      - name: Skip when no hosted database is configured
+        if: ${{ env.DATABASE_URL == '' }}
+        run: echo "DATABASE_URL secret not set; nothing to do."
+      - uses: actions/checkout@v4
+        if: ${{ env.DATABASE_URL != '' }}
+      - uses: actions/setup-python@v5
+        if: ${{ env.DATABASE_URL != '' }}
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install
+        if: ${{ env.DATABASE_URL != '' }}
+        run: pip install -r requirements.txt "psycopg[binary]>=3.2"
+      - name: Run the daily job
+        if: ${{ env.DATABASE_URL != '' }}
+        run: python -m opspilot.jobs.run_daily --advance
